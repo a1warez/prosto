@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Закрытая страница</title>
+</head>
+<body>
+<h1>Закрытая страница</h1>
+<p>Доступ только для авторизованных пользователей</p>
+<form th:action="@{/logout}" method="post">
+    <input type="submit" value="Выйти"/>
+</form>
+</body>
+</html>
